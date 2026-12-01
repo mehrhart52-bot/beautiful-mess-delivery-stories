@@ -13,8 +13,9 @@ export default async function Login({ searchParams }: { searchParams: Promise<{ 
   const params = await searchParams;
   return <div className="auth-card">
     <p className="eyebrow">Connection Stories</p>
-    <h1>Welcome back</h1>
-    <p>Log in with your email address to share and read connection stories.</p>
+    <h1>Welcome to Connection Stories</h1>
+    <p>First time here? <Link href="/signup">Create an account</Link> to share and read connection stories.</p>
+    <p>Already have an account? Log in below with your email address and password.</p>
     <Notice {...params} />
     <form action={login}>
       <div className="field"><label htmlFor="email">Email address</label><input id="email" name="email" type="email" autoComplete="email" required /></div>
